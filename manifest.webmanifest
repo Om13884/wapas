@@ -1,0 +1,1 @@
+{ "name": "Wapas Lost and Found", "short_name": "Wapas", "start_url": "./", "display": "standalone", "background_color": "#ffc72c", "theme_color": "#ffc72c", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
